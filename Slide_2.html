@@ -1,0 +1,404 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Four - Menu</title>
+  <link rel="stylesheet" href="Slide_.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1>The Four</h1>
+      <nav class="nav-links">
+        <a href="Slide_1.html">Slide 1</a>
+        <a href="Slide_2.html">Slide 2</a>
+        <a href="Slide_3.html">Slide 3</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 12px; margin-left: auto;">
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="text" id="search-input" placeholder="Cari menu..." />
+        </div>
+        <button id="cart-btn" class="cart-btn" type="button" aria-label="Keranjang pesanan">🛒<span class="cart-badge" id="cart-badge">0</span></button>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Ubah tema">🌙</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section class="section menu-section">
+      <h2 class="section-title">Menu Utama</h2>
+      <p class="section-description">Halaman menu menampilkan 12 pilihan makanan dengan sub-menu yang linking ke halaman utama.</p>
+      <div class="cards">
+        <article class="card">
+          <h3 class="card-title"><span class="food-icon">🍚</span>Menu 1: Nasi Goreng</h3>
+          <p class="card-desc">Nasi goreng special dengan taburan bawang goreng dan telur mata sapi.</p>
+          <p class="card-price">Harga: Rp 25.000</p>
+          <div class="quantity-selector">
+            <button class="qty-btn minus-btn" type="button">−</button>
+            <span class="qty-display">0</span>
+            <button class="qty-btn plus-btn" type="button">+</button>
+          </div>
+          <button class="order-btn" type="button">Order Now</button>
+        </article>
+        <article class="card">
+          <h3 class="card-title"><span class="food-icon">🍲</span>Menu 2: Soto Ayam</h3>
+          <p class="card-desc">Kuah kuning hangat dengan suwiran ayam dan taburan bawang merah goreng.</p>
+          <p class="card-price">Harga: Rp 22.000</p>
+          <div class="quantity-selector">
+            <button class="qty-btn minus-btn" type="button">−</button>
+            <span class="qty-display">0</span>
+            <button class="qty-btn plus-btn" type="button">+</button>
+          </div>
+          <button class="order-btn" type="button">Order Now</button>
+        </article>
+        <article class="card">
+          <h3 class="card-title"><span class="food-icon">🍗</span>Menu 3: Ayam Bakar</h3>
+          <p class="card-desc">Ayam bakar manis pedas dengan sambal kecap dan lalapan segar.</p>
+          <p class="card-price">Harga: Rp 28.000</p>
+          <div class="quantity-selector">
+            <button class="qty-btn minus-btn" type="button">−</button>
+            <span class="qty-display">0</span>
+            <button class="qty-btn plus-btn" type="button">+</button>
+          </div>
+          <button class="order-btn" type="button">Order Now</button>
+        </article>
+        <article class="card">
+          <h3 class="card-title"><span class="food-icon">🍜</span>Menu 4: Mie Ayam</h3>
+          <p class="card-desc">Mie kenyal dengan topping ayam bumbu dan pangsit goreng.</p>
+          <p class="card-price">Harga: Rp 20.000</p>
+          <div class="quantity-selector">
+            <button class="qty-btn minus-btn" type="button">−</button>
+            <span class="qty-display">0</span>
+            <button class="qty-btn plus-btn" type="button">+</button>
+          </div>
+          <button class="order-btn" type="button">Order Now</button>
+        </article>
+        <article class="card">
+          <h3 class="card-title"><span class="food-icon">🥗</span>Menu 5: Gado-Gado</h3>
+          <p class="card-desc">Sayuran segar dengan saus kacang gurih dan kerupuk renyah.</p>
+          <p class="card-price">Harga: Rp 18.000</p>
+          <div class="quantity-selector">
+            <button class="qty-btn minus-btn" type="button">−</button>
+            <span class="qty-display">0</span>
+            <button class="qty-btn plus-btn" type="button">+</button>
+          </div>
+          <button class="order-btn" type="button">Order Now</button>
+        </article>
+        <article class="card">
+          <h3 class="card-title"><span class="food-icon">🍖</span>Menu 6: Rendang</h3>
+          <p class="card-desc">Daging empuk berbalut bumbu rempah yang kaya rasa.</p>
+          <p class="card-price">Harga: Rp 35.000</p>
+          <div class="quantity-selector">
+            <button class="qty-btn minus-btn" type="button">−</button>
+            <span class="qty-display">0</span>
+            <button class="qty-btn plus-btn" type="button">+</button>
+          </div>
+          <button class="order-btn" type="button">Order Now</button>
+        </article>
+        <article class="card">
+          <h3 class="card-title"><span class="food-icon">🍛</span>Menu 7: Nasi Campur</h3>
+          <p class="card-desc">Pilihan lauk lengkap dengan sayur dan sambal khas.</p>
+          <p class="card-price">Harga: Rp 30.000</p>
+          <div class="quantity-selector">
+            <button class="qty-btn minus-btn" type="button">−</button>
+            <span class="qty-display">0</span>
+            <button class="qty-btn plus-btn" type="button">+</button>
+          </div>
+          <button class="order-btn" type="button">Order Now</button>
+        </article>
+        <article class="card">
+          <h3 class="card-title"><span class="food-icon">🍗</span>Menu 8: Ayam Geprek</h3>
+          <p class="card-desc">Ayam crispy dengan sambal bawang pedas, disajikan panas.</p>
+          <p class="card-price">Harga: Rp 26.000</p>
+          <div class="quantity-selector">
+            <button class="qty-btn minus-btn" type="button">−</button>
+            <span class="qty-display">0</span>
+            <button class="qty-btn plus-btn" type="button">+</button>
+          </div>
+          <button class="order-btn" type="button">Order Now</button>
+        </article>
+        <article class="card">
+          <h3 class="card-title"><span class="food-icon">🍛</span>Menu 9: Pempek</h3>
+          <p class="card-desc">Pempek lembut dengan cuko pedas dan irisan timun segar.</p>
+          <p class="card-price">Harga: Rp 24.000</p>
+          <div class="quantity-selector">
+            <button class="qty-btn minus-btn" type="button">−</button>
+            <span class="qty-display">0</span>
+            <button class="qty-btn plus-btn" type="button">+</button>
+          </div>
+          <button class="order-btn" type="button">Order Now</button>
+        </article>
+        <article class="card">
+          <h3 class="card-title"><span class="food-icon">🍵</span>Menu 10: Es Teh Manis</h3>
+          <p class="card-desc">Minuman dingin segar untuk melengkapi setiap hidangan.</p>
+          <p class="card-price">Harga: Rp 12.000</p>
+          <div class="quantity-selector">
+            <button class="qty-btn minus-btn" type="button">−</button>
+            <span class="qty-display">0</span>
+            <button class="qty-btn plus-btn" type="button">+</button>
+          </div>
+          <button class="order-btn" type="button">Order Now</button>
+        </article>
+        <article class="card">
+          <h3 class="card-title"><span class="food-icon">🍛</span>Menu 11: Ayam Penyet</h3>
+          <p class="card-desc">Ayam goreng penyet dengan sambal terasi pedas dan lalapan segar.</p>
+          <p class="card-price">Harga: Rp 27.000</p>
+          <div class="quantity-selector">
+            <button class="qty-btn minus-btn" type="button">−</button>
+            <span class="qty-display">0</span>
+            <button class="qty-btn plus-btn" type="button">+</button>
+          </div>
+          <button class="order-btn" type="button">Order Now</button>
+        </article>
+        <article class="card">
+          <h3 class="card-title"><span class="food-icon">🍚</span>Menu 12: Nasi Uduk Komplit</h3>
+          <p class="card-desc">Nasi uduk wangi dengan telur, tempe orek, dan sambal kacang.</p>
+          <p class="card-price">Harga: Rp 23.000</p>
+          <div class="quantity-selector">
+            <button class="qty-btn minus-btn" type="button">−</button>
+            <span class="qty-display">0</span>
+            <button class="qty-btn plus-btn" type="button">+</button>
+          </div>
+          <button class="order-btn" type="button">Order Now</button>
+        </article>
+      </div>
+      <p class="footer-note">Ingin melihat halaman lengkap? Klik Slide 1 untuk melihat semua slide dalam satu halaman.</p>
+    </section>
+  </main>
+  
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="cart-modal">
+    <div class="cart-content">
+      <div class="cart-header">
+        <h2>🛒 Keranjang Pesanan</h2>
+        <button class="cart-close" id="cart-close" type="button">&times;</button>
+      </div>
+      <div class="cart-items" id="cart-items">
+        <div class="cart-empty">Keranjang kosong. Tambahkan pesanan untuk melanjutkan!</div>
+      </div>
+      <div class="cart-footer" id="cart-footer" style="display: none;">
+        <div class="cart-total">
+          <span>Total Item:</span>
+          <span id="total-items">0</span>
+        </div>
+        <div class="cart-total-price">
+          <span>Total Harga:</span>
+          <span id="total-price">Rp 0</span>
+        </div>
+        <div class="payment-options">
+          <label for="payment-method">Metode Pembayaran:</label>
+          <select id="payment-method">
+            <option value="cash">Cash</option>
+            <option value="qris">QRIS</option>
+          </select>
+        </div>
+        <div class="cart-actions">
+          <button class="cart-btn-clear" id="cart-btn-clear" type="button">Bersihkan</button>
+          <button class="cart-btn-checkout" id="cart-btn-checkout" type="button">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Shopping cart state
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+    // Cart functions
+    const updateCartDisplay = () => {
+      const cartItemsContainer = document.getElementById('cart-items');
+      const cartFooter = document.getElementById('cart-footer');
+      const cartBadge = document.getElementById('cart-badge');
+      const totalItems = document.getElementById('total-items');
+      
+      cartBadge.textContent = cart.length;
+      
+      if (cart.length === 0) {
+        cartItemsContainer.innerHTML = '<div class="cart-empty">Keranjang kosong. Tambahkan pesanan untuk melanjutkan!</div>';
+        cartFooter.style.display = 'none';
+      } else {
+        cartItemsContainer.innerHTML = cart.map((item, index) => `
+          <div class="cart-item">
+            <div class="cart-item-info">
+              <div class="cart-item-name">${item.name}</div>
+              <div class="cart-item-qty">Jumlah: ${item.quantity} porsi</div>
+              ${item.note ? `<div class="cart-item-note">Catatan: ${item.note}</div>` : ``}
+            </div>
+            <button class="cart-remove-btn" data-index="${index}" type="button">✕</button>
+          </div>
+        `).join('');
+        cartFooter.style.display = 'flex';
+        const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+        totalItems.textContent = cart.reduce((sum, item) => sum + item.quantity, 0);
+        
+        // Update total price display
+        const totalPriceEl = document.getElementById('total-price');
+        if (totalPriceEl) {
+          totalPriceEl.textContent = `Rp ${totalPrice.toLocaleString('id-ID')}`;
+        }
+        
+        // Add event listeners to remove buttons
+        document.querySelectorAll('.cart-remove-btn').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const index = parseInt(e.target.dataset.index);
+            cart.splice(index, 1);
+            localStorage.setItem('cart', JSON.stringify(cart));
+            updateCartDisplay();
+          });
+        });
+      }
+    };
+
+    const addToCart = (itemName, quantity, note = '', price = 0) => {
+      const existingItem = cart.find(item => item.name === itemName);
+      if (existingItem) {
+        existingItem.quantity += quantity;
+        if (note) existingItem.note = note;
+      } else {
+        cart.push({ name: itemName, quantity, note, price });
+      }
+      localStorage.setItem('cart', JSON.stringify(cart));
+      updateCartDisplay();
+      
+      // Show brief notification
+      const cartBtn = document.getElementById('cart-btn');
+      cartBtn.style.transform = 'scale(1.15)';
+      setTimeout(() => {
+        cartBtn.style.transform = 'scale(1)';
+      }, 300);
+    };
+
+    // Cart modal controls
+    const cartModal = document.getElementById('cart-modal');
+    const cartBtn = document.getElementById('cart-btn');
+    const cartClose = document.getElementById('cart-close');
+    const cartBtnClear = document.getElementById('cart-btn-clear');
+    const cartBtnCheckout = document.getElementById('cart-btn-checkout');
+
+    cartBtn.addEventListener('click', () => {
+      cartModal.classList.add('active');
+    });
+
+    cartClose.addEventListener('click', () => {
+      cartModal.classList.remove('active');
+    });
+
+    cartModal.addEventListener('click', (e) => {
+      if (e.target === cartModal) {
+        cartModal.classList.remove('active');
+      }
+    });
+
+    cartBtnClear.addEventListener('click', () => {
+      cart = [];
+      localStorage.setItem('cart', JSON.stringify(cart));
+      updateCartDisplay();
+    });
+
+    cartBtnCheckout.addEventListener('click', () => {
+      const paymentMethod = document.getElementById('payment-method').value;
+      const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+      alert(`📦 Terima kasih atas pesananmu!\n\nTotal ${cart.length} item dengan harga Rp ${totalPrice.toLocaleString('id-ID')}.\n\nMetode Pembayaran: ${paymentMethod === 'cash' ? 'Cash' : 'QRIS'}\n\nSilakan lanjutkan ke pembayaran.`);
+      cart = [];
+      localStorage.setItem('cart', JSON.stringify(cart));
+      updateCartDisplay();
+      cartModal.classList.remove('active');
+    });
+
+    // Quantity selector functionality
+    document.querySelectorAll('.card').forEach(card => {
+      const minusBtn = card.querySelector('.minus-btn');
+      const plusBtn = card.querySelector('.plus-btn');
+      const qtyDisplay = card.querySelector('.qty-display');
+      const orderBtn = card.querySelector('.order-btn');
+      const itemName = card.querySelector('.card-title').textContent.replace(/[🍖🍛🍵🧃🍋🥤💧]/g, '').trim();
+      let orderNote = card.querySelector('.order-note');
+      if (!orderNote) {
+        orderNote = document.createElement('textarea');
+        orderNote.className = 'order-note';
+        orderNote.placeholder = 'Catatan khusus / permintaan khusus...';
+        orderNote.rows = 2;
+        card.insertBefore(orderNote, orderBtn);
+      }
+      
+      let quantity = 0;
+      
+      minusBtn.addEventListener('click', () => {
+        if (quantity > 0) {
+          quantity--;
+          qtyDisplay.textContent = quantity;
+        }
+      });
+      
+      plusBtn.addEventListener('click', () => {
+        quantity++;
+        qtyDisplay.textContent = quantity;
+      });
+      
+      orderBtn.addEventListener('click', () => {
+        const noteText = orderNote ? orderNote.value.trim() : '';
+        const priceText = card.querySelector('.card-price').textContent.replace('Harga: Rp ', '').replace('.', '').trim();
+        const price = parseInt(priceText) || 0;
+        if (quantity > 0) {
+          addToCart(itemName, quantity, noteText, price);
+          alert(`✅ ${itemName}\n${quantity} porsi ditambahkan ke keranjang!${noteText ? `\nCatatan: ${noteText}` : ''}`);
+          quantity = 0;
+          qtyDisplay.textContent = quantity;
+          if (orderNote) orderNote.value = '';
+        } else {
+          alert('⚠️ Silakan pilih jumlah pesanan terlebih dahulu!');
+        }
+      });
+    });
+
+    // Search functionality
+    const searchInput = document.getElementById('search-input');
+    const cards = document.querySelectorAll('.card');
+    searchInput.addEventListener('input', () => {
+      const query = searchInput.value.toLowerCase().trim();
+      let hasMatch = false;
+      cards.forEach(card => {
+        const title = card.querySelector('.card-title').textContent.toLowerCase();
+        const desc = card.querySelector('.card-desc').textContent.toLowerCase();
+        const match = title.includes(query) || desc.includes(query);
+        if (match && query.length > 0) {
+          card.classList.remove('hidden');
+          card.classList.add('highlight');
+          if (!hasMatch) {
+            card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            hasMatch = true;
+          }
+        } else if (query.length > 0) {
+          card.classList.add('hidden');
+          card.classList.remove('highlight');
+        } else {
+          card.classList.remove('hidden', 'highlight');
+        }
+      });
+    });
+
+    // Theme toggle functionality
+    const themeToggle = document.getElementById('theme-toggle');
+    const root = document.body;
+    const storedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const setTheme = theme => {
+      if (theme === 'dark') {
+        root.classList.add('dark-mode');
+        themeToggle.textContent = '☀️';
+      } else {
+        root.classList.remove('dark-mode');
+        themeToggle.textContent = '🌙';
+      }
+      localStorage.setItem('theme', theme);
+    };
+    const initialTheme = storedTheme || (prefersDark ? 'dark' : 'light');
+    setTheme(initialTheme);
+    themeToggle.addEventListener('click', () => setTheme(root.classList.contains('dark-mode') ? 'light' : 'dark'));
+
+    // Initialize cart display on page load
+    updateCartDisplay();
+  </script>
+</body>
+</html>
